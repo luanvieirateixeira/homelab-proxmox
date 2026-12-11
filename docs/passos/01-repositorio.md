@@ -16,9 +16,9 @@ O repositório está estruturado para funcionar como "docs as code", com a docum
 Criei o repositório `homelab`, montei a estrutura de pastas (`docs/`, `terraform/`, `ansible/`, `docker/`), o `.gitignore` e o README inicial.
 
 ## Como provei
-- [ ] Clonei em uma pasta limpa e o README renderiza bem
-- [ ] Os links do roadmap apontam para arquivos que existem
-- [ ] Um `.env` de teste não aparece no `git status`
+- [X] Clonei em uma pasta limpa e o README renderiza bem
+- [X] Os links do roadmap apontam para arquivos que existem
+- [X] Um `.env` de teste não aparece no `git status`
 
 ## Problemas
 Nenhum.
