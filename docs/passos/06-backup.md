@@ -55,3 +55,28 @@ qm set 127 -scsi1 local-lvm:[x],backup=0
 - Com o pve-03 desligado, os backups dos outros nós falham
 - O DR da própria VM `pbs` ainda não foi testado
 - Próximo: passo 07 (máquina de controle) e, mais adiante, cópia para o S3 (passo 15)
+
+<details>
+<summary>Lembrete: como funcionam job, prune, GC e verify</summary>
+
+```
+21:00  JOB      Proxmox cria os backups novos
+22:00  PRUNE    PBS apaga versões antigas
+18:00  GC       PBS libera o espaço (só aos sábados)
+23:00  VERIFY   PBS confere a integridade dos dados
+```
+
+| Tarefa | O que faz |
+|---|---|
+| **Job** | Copia cada VM/CT para o PBS com a máquina ligada (modo Snapshot). A VM 127 fica de fora |
+| **Prune** | Aplica a retenção e apaga o "índice" das versões antigas |
+| **GC** | Apaga os chunks que nenhuma versão usa mais. É aqui que o espaço volta |
+| **Verify** | Lê os dados gravados e detecta corrupção antes de eu precisar restaurar |
+
+**Retenção:** `keep-daily=7` mantém o último backup de cada um dos 7 últimos dias. `keep-weekly=4` mantém o último de cada uma das 4 últimas semanas. As regras se somam (~10 pontos de restauração).
+
+**Por que essa ordem:** o prune vem depois do job (a versão nova já existe), o GC depois do prune (só apaga o que ficou sem uso, e só chunks com mais de ~24 h) e o verify por último (é o mais pesado no HDD).
+
+**Conceitos:** RPO = quanto dado posso perder (~24 h). RTO = quanto tempo levo para voltar.
+
+</details>
