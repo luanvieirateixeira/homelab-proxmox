@@ -52,7 +52,7 @@ Membership information
 0x00000003          1 192.168.1.13
 ```
 
-![Cluster](docs/imgs/proxmox-cluster.png)
+![Cluster](../imgs/proxmox-cluster.png)
 
 ## Como provei
 - [x] `pvecm status`: 3 nós, `Quorate: Yes`
