@@ -52,6 +52,8 @@ Membership information
 0x00000003          1 192.168.1.13
 ```
 
+![Cluster](/home/luan/homelab-proxmox/docs/imgs/proxmox-cluster.png)
+
 ## Como provei
 - [x] `pvecm status`: 3 nós, `Quorate: Yes`
 - [x] Desliguei o pve-03: o cluster continuou `Quorate` com 2 nós
