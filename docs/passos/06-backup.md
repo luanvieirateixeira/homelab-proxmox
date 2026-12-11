@@ -44,7 +44,7 @@ qm set 127 -scsi1 local-lvm:[x],backup=0
 - RTO medido: ~1 min 40 s para um CT de 1 GiB. Para VMs maiores, a
   estimativa é ~25 min por 20 GiB (HDD a ~13,7 MiB/s).
 
-  ![Backup](/home/luan/homelab-proxmox/docs/imgs/proxmox-backup.png)
+  ![Backup](docs/imgs/proxmox-backup.png)
 
 ## Problemas
 - ID travado em 999 no restore → pela aba do CT o restore sobrescreve o original; para um ID novo, abrir o snapshot pelo storage `pbs`

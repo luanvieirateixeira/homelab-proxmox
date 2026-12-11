@@ -16,7 +16,7 @@ O pendrive dá boot e abre o instalador do Proxmox nos notebooks.
 2. Copiei a ISO do Proxmox VE 9.3 para dentro dele
 3. Dei boot nos notebooks pelo pendrive
 
-![Homelab](/home/luan/homelab-proxmox/docs/imgs/proxmox-install.jpeg)
+![Homelab](docs/imgs/proxmox-install.jpeg)
 
 ## Como provei
 - [x] O instalador do Proxmox abriu nos três notebooks
