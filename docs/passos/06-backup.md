@@ -39,7 +39,7 @@ qm set 127 -scsi1 local-lvm:[x],backup=0
 - [x] Depois do reboot do pve-03, `pvesm status` mostra `pbs` ativo nos 3 nós
 
 ## Resultados
-- RPO atual: ~24 h (backup diário às 02:00). Aceitável para o lab hoje;
+- RPO atual: ~24 h (backup diário às 21:00). Aceitável para o lab hoje;
   para o file server e o banco, a meta é 4 h, com jobs adicionais mais adiante.
 - RTO medido: ~1 min 40 s para um CT de 1 GiB. Para VMs maiores, a
   estimativa é ~25 min por 20 GiB (HDD a ~13,7 MiB/s).
