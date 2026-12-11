@@ -1,6 +1,6 @@
 # 04 · Proxmox nos três nós
 
-**Status:** 🔨 · **Data:** 10/12/2026 · **Tempo:** 2hrs
+**Status:** ✅ · **Data:** 10/12/2026 · **Tempo:** 2hrs
 
 ## Objetivo
 Instalar o Proxmox VE 9.3 nos três notebooks (pve-01, pve-02 e pve-03) e deixar os nós prontos para formar o cluster.
