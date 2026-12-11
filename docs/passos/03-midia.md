@@ -1,6 +1,6 @@
 # 03 · Mídia de instalação
 
-**Status:** ✅ · **Data:** 10/12/2026 · **Tempo:** 30 min
+**Status:** ✅ · **Data:** 06/12/2026 · **Tempo:** 30 min
 
 ## Objetivo
 Criar um pendrive de instalação com Ventoy para instalar o Proxmox VE nos três notebooks.

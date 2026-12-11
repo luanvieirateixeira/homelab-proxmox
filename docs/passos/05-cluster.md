@@ -1,6 +1,6 @@
 # 05 · Cluster "homelab"
 
-**Status:** ✅ · **Data:** 06/12/2026 · **Tempo:** [x] h
+**Status:** ✅ · **Data:** 06/12/2026 · **Tempo:** 1h
 
 ## Objetivo
 Juntar pve-01, pve-02 e pve-03 em um cluster Proxmox com quorum.

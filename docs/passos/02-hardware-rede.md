@@ -1,6 +1,6 @@
 # 02 · Hardware e rede
 
-**Status:** ✅ · **Data:** 10/12/2026 · **Tempo:** 1 h
+**Status:** ✅ · **Data:** 06/12/2026 · **Tempo:** 1 h
 
 ## Objetivo
 Deixar a base física do lab pronta: energia estável e rede local funcionando, com IPs fixos para todas as máquinas.
