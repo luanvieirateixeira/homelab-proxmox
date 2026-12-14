@@ -1,0 +1,73 @@
+# ───────── Segredos (nunca vão para o Git) ─────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+*.cred
+id_rsa*
+id_ed25519*
+*.vault-pass
+.vault_pass*
+vault_pass*
+
+# ───────── Terraform ─────────
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+# .terraform.lock.hcl DEVE ser versionado: não ignore
+
+# ───────── Ansible ─────────
+*.retry
+.ansible/
+ansible.log
+
+# ───────── Docker (dados das stacks) ─────────
+docker/**/data/
+docker/**/volumes/
+docker/**/logs/
+
+# ───────── Python ─────────
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ───────── Arquivos grandes (imagens, discos, backups) ─────────
+*.iso
+*.img
+*.qcow2
+*.ova
+*.vma
+*.vma.zst
+*.tar.zst
+*.pcap
+
+# ───────── Logs e temporários ─────────
+*.log
+*.tmp
+*.bak
+*.orig
+*.swp
+
+# ───────── Editor e sistema ─────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
